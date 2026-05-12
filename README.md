@@ -1,6 +1,7 @@
 # Superstore Sales Analytics Dashboard
 
 The project is live at: https://dashboardproject-srijit.streamlit.app/
+
 This project is a multi-page interactive dashboard built with Streamlit, Pandas, and Plotly. It uses a Superstore-style sales dataset to practice core Data Analytics concepts such as data loading, filtering, aggregation, KPI creation, trend analysis, profit analysis, and dashboard storytelling.
 
 The project is best described as a Data Analytics / Business Intelligence project. It focuses on exploring and presenting business data rather than building machine learning models.
